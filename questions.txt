@@ -1,0 +1,61 @@
+Math|What is 2 + 2?|4|3|5|1|A|Easy|1
+Math|What is 5 * 3?|15|10|20|8|A|Easy|1
+Math|What is 10 - 4?|6|14|5|7|A|Easy|1
+Math|What is 7 + 8?|15|16|14|17|A|Easy|1
+Math|What is 9 / 3?|3|6|2|4|A|Easy|1
+Math|Solve for x: 2x = 10|||||x=5|Medium|1
+Math|What is the area of a square with side 4?|||||16|Medium|1
+Math|Solve: x + 5 = 12|||||x=7|Medium|1
+Math|What is 25% of 200?|||||50|Medium|1
+Math|Find the perimeter of a rectangle 3x5|||||16|Medium|1
+Math|Solve quadratic: x^2 - 5x + 6 = 0|||||x=2 or x=3|Hard|1
+Math|What is the derivative of x^2?|||||2x|Hard|1
+Math|Integrate 3x dx|||||1.5x^2 + C|Hard|1
+Math|Sin(90 degrees) = ?|||||1|Hard|1
+Math|Log base 10 of 100|||||2|Hard|1
+Science|What is H2O?|Water|Oxygen|Hydrogen|Acid|A|Easy|1
+Science|Which planet has rings?|Saturn|Earth|Mars|Jupiter|A|Easy|1
+Science|What is the largest organ in the human body?|Skin|Liver|Heart|Lung|A|Easy|1
+Science|What gas do plants absorb?|Carbon Dioxide|Oxygen|Nitrogen|Helium|A|Easy|1
+Science|What is the speed of light?|300000 km/s|150000 km/s|500000 km/s|100000 km/s|A|Easy|1
+Science|What is photosynthesis?|||||Process by which plants make food using sunlight|Medium|1
+Science|Name the three states of matter|||||Solid, Liquid, Gas|Medium|1
+Science|What is Newton's first law?|||||An object at rest stays at rest unless acted upon|Medium|1
+Science|What is DNA?|||||Deoxyribonucleic acid, genetic material|Medium|1
+Science|What causes tides?|||||Gravitational pull of the moon and sun|Medium|1
+Science|Explain quantum entanglement briefly|||||Particles linked so state of one instantly influences the other|Hard|1
+Science|What is the Heisenberg uncertainty principle?|||||Cannot know position and momentum precisely at same time|Hard|1
+Science|Describe the structure of an atom|||||Nucleus with protons and neutrons, surrounded by electrons|Hard|1
+Science|What is black hole event horizon?|||||Boundary beyond which nothing can escape|Hard|1
+Science|Explain E=mc^2|||||Energy equals mass times speed of light squared|Hard|1
+English|What is a noun?|Person, place, thing|Action|Describes|Connects|A|Easy|1
+English|Synonym of happy?|Joyful|Sad|Angry|Tired|A|Easy|1
+English|What is a verb?|Action word|Naming word|Describing word|Joining word|A|Easy|1
+English|Antonym of hot?|Cold|Warm|Boiling|Mild|A|Easy|1
+English|How many letters in 'cat'?|3|4|2|5|A|Easy|1
+English|Correct spelling: Recieve or Receive?|||||Receive|Medium|1
+English|What is an idiom?|||||Expression with figurative meaning|Medium|1
+English|Write a sentence using 'brave'|||||The firefighter was brave.|Medium|1
+English|What is passive voice?|||||Subject receives the action|Medium|1
+English|Punctuate: Lets eat grandma|||||Let's eat, Grandma!|Medium|1
+English|Analyze the theme in 'To Kill a Mockingbird'|||||Racial injustice and moral growth|Hard|1
+English|What is iambic pentameter?|||||Unstressed-stressed syllables, five feet per line|Hard|1
+English|Explain oxymoron with example|||||Contradictory terms, e.g., jumbo shrimp|Hard|1
+English|Differentiate simile and metaphor|||||Simile uses like/as, metaphor direct comparison|Hard|1
+English|What is stream of consciousness?|||||Narrative technique mimicking thought flow|Hard|1
+History|Who was the first US President?|George Washington|Abraham Lincoln|Thomas Jefferson|John Adams|A|Easy|1
+History|What year did WWII end?|1945|1939|1941|1950|A|Easy|1
+History|Who built the Great Wall?|Chinese|Romans|Egyptians|Greeks|A|Easy|1
+History|What is the Renaissance?|Rebirth of art and learning|Dark Ages|Industrial Revolution|Cold War|A|Easy|1
+History|Who discovered America?|Christopher Columbus|Vasco da Gama|Marco Polo|Ferdinand Magellan|A|Easy|1
+History|What caused the fall of the Roman Empire?|||||Invasions, economic troubles, military decline|Medium|1
+History|Name the treaty ending WWI|||||Treaty of Versailles|Medium|1
+History|What was the Boston Tea Party?|||||Protest against tea tax by dumping tea in harbor|Medium|1
+History|Who was Cleopatra?|||||Queen of Egypt|Medium|1
+History|What is the Magna Carta?|||||Document limiting king's power, 1215|Medium|1
+History|Discuss the causes of the French Revolution|||||Inequality, enlightenment ideas, financial crisis|Hard|1
+History|What was the significance of the Battle of Waterloo?|||||Ended Napoleon's rule|Hard|1
+History|Explain the Opium Wars|||||Conflicts between Britain and China over trade|Hard|1
+History|What role did the Silk Road play in history?|||||Trade route connecting East and West|Hard|1
+History|Analyze the impact of the Industrial Revolution|||||Urbanization, technological advancement, social changes|Hard|1
+Math|1+10|11|10|9|1|A|easy|0

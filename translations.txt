@@ -1,0 +1,111 @@
+# translations.txt - Full Translation File
+# Save this as UTF-8 encoding in the same directory as your C++ executable
+# Format: key|en:English|fil:Filipino|jp:Japanese|th:Thai|ch:Chinese
+
+MENU|en:School Quiz System – Student & Teacher Panel|fil:Paaralan Quiz System – Student & Teacher Panel|jp:Sukuuru Kuizu Shisutemu – Gakusei and Kyoushi Paneru|th:Rop Khwit Rongrian – Phaeng Naksuea Lae Khru|ch:Xuexiao Ceyan Xitong – Xuesheng He Jiaoshi Mianban
+Student Panel|en:Student Panel|fil:Panel ng Studyante|jp:Gakusei Paneru|th:Phaeng Naksuea|ch:Xuesheng Mianban
+Teacher Panel|en:Teacher Panel|fil:Panel ng Guro|jp:Kyoushi Paneru|th:Phaeng Khru|ch:Jiaoshi Mianban
+Exit|en:Exit|fil:Lumabas|jp:Shuuryou|th:Ok|ch:Tuichu
+Register|en:Register|fil:Magrehistro|jp:Tourokusuru|th:Long Thabian|ch:Zhuce
+Login|en:Login|fil:Mag-login|jp:Rogu In|th:Khao Su Rab|ch:Denglu
+Back|en:Back|fil:Bumalik|jp:Modoru|th:Klap|ch:Fanhui
+Take Quiz|en:Take Quiz|fil:Magsagawa ng Pagsusulit|jp:Kuizu ni Sanka Suru|th:Tham Baep Thotsop|ch:Canjia Ceyan
+View Dashboard|en:View Dashboard (Total Score)|fil:Tingnan ang Dashboard (Total Score)|jp:Dasshuboodo|th:Duu Daetbor Do|ch:Chakan Yibiaoban
+View Leaderboard|en:View Leaderboard|fil:Tingnan ang Leaderboard|jp:Riidabo Do |th:Duu Li Doe Bo Do|ch:Chakan Paihangbang
+Logout|en:Logout|fil:Mag-logout|jp:Rogu Auto|th:Ok Jak Rabob|ch:Dengchu
+Add Question|en:Add Question|fil:Magdagdag ng Tanong|jp:Shitsumon|th:Phoem Khamtham|ch:Tianjia Wenti
+Edit Question|en:Edit Question|fil:I-edit ang Tanong|jp:Shitsumon|th:Kae Khai Khamtham|ch:Bianji Wenti
+Delete Question|en:Delete Question|fil:Tanggalin ang Tanong|jp:Shitsumon|th:Lop Khamtham|ch:Shanchu Wenti
+Toggle Publish|en:Toggle Publish/Unpublish Question|fil:I-publish/I-unpublish ang Tanong|jp:Kouka i Hikoukai ni Suru|th:Phoei Phrae Son Khamtham|ch:Fabu Chexiao Fabu Wenti
+View Students Scores|en:View Students' Scores|fil:Tingnan ang Puntos ng Estudyante|jp:Gakusei no Sokoa |th:Duu Khankhaon Khong Naksuea|ch:Chakan Xuesheng Chengji
+Remove Student|en:Remove Student|fil:Alisin ang Estudyante|jp:Gakusei|th:Lop Naksuea|ch:Shanchu Xuesheng
+Student Menu|en:Student Menu|fil:Menu ng Estudyante|jp:Gakusei Menyuu|th:Menu Naksuea|ch:Xuesheng Caidan
+Student Panel|en:Student Panel|fil:Panel ng Estudyante|jp:Gakusei Paneru|th:Phaeng Naksuea|ch:Xuesheng Mianban
+Teacher Panel|en:Teacher Panel|fil:Panel ng Guro|jp:Kyoushi Paneru|th:Phaeng Khru|ch:Jiaoshi Mianban
+Dashboard|en:Student Dashboard|fil:Dashboard ng Estudyante|jp:Gakusei Dasshuboodo|th:Daetbor Do Naksuea|ch:Xuesheng Yibiaoban
+Leaderboard|en:LEADERBOARD (Top 5)|fil:LEADERBOARD (Top 5)|jp:Riidabo Do (Toppu Faibu)|th:Li Doe Bo Do Chan Nam Ha|ch:Paihangbang Qian Wu Ming
+Quiz|en:Quiz|fil:Pagsusulit|jp:Kuizu|th:Baep Thotsop|ch:Ceyan
+Quiz Results|en:QUIZ RESULTS|fil:RESULTA NG PAGSUSULIT|jp:Kuizu Kekka|th:Phon Kan Thotsop|ch:Ceyan Jieguo
+Question Text|en:Question|fil:Tanong|jp:Shitsumon|th:Khamtham|ch:Wenti
+Hints Left|en:Hints left|fil:Mga payo na natitira|jp:Nokori Hinto|th:Kham Naenam Thi Luea|ch:Shengyu Tishi
+Name|en:Name|fil:Pangalan|jp:Namae|th:Chue|ch:Mingcheng
+Username|en:Username|fil:Username|jp:Yuzaa Mei|th:Chue Phuchai|ch:Yonghuming
+Schoolid|en:School ID|fil:School ID|jp:Gakkou Aidi|th:Rahat Rongrian|ch:Xuexiao ID
+Subject|en:Subject|fil:Paksa|jp:Kemu|th:Wicha|ch:Kemu
+Total Score|en:Total Score|fil:Kabuuang Puntos|jp:Goukei Sokoa|th:Khankhaon Ruam|ch:Zongfen
+Score|en:Raw Score|fil:Raw Score|jp:Sokoa|th:Khankhaon Dip|ch:Yuanshi Fenshu
+Percentage|en:Percentage|fil:Porsyento|jp:Paasenteeji|th:Roi La|ch:Baifenbi
+Grade|en:Letter Grade|fil:Titik na Grado|jp:Retaa Gureedo|th:Kred Tua Akson|ch:Zimu Dengji
+Students Scores|en:STUDENTS' SCORES|fil:PUNTOS NG ESTUDYANTE|jp:Xuesheng no Sokoa|th:Khankhaon Khong Naksuea|ch:Xuesheng Chengji
+Students|en:Students|fil:Mga Studyante|jp:Xuesheng|th:Naksuea|ch:Xuesheng
+Enter Choice|en:Enter Choice|fil:Pumili|jp:Sentaku o Nyuuryoku|th:Lueak|ch:Qing Xuanze
+Username|en:Enter username|fil:Ipasok ang username|jp:Yuzaa Mei |th:Sai Chue Phuchai|ch:Shuru Yonghuming
+Password|en:Enter password|fil:Ipasok ang password|jp:Pasuwaado |th:Sai Rahat Phan|ch:Shuru Mima
+Fullname|en:Enter full name|fil:Ipasok ang buong pangalan|jp:Furuneemu |th:Sai Chue Tem|ch:Shuru Quanming
+Schoolid|en:Enter school ID|fil:Ipasok ang school ID|jp:Gakkou Aidi |th:Sai Rahat Rongrian|ch:Shuru Xuexiao ID
+Teacherid|en:Enter teacher ID|fil:Ipasok ang teacher ID|jp:Kyoushi Aidi|th:Sai Rahat Khru|ch:Shuru Jiaoshi ID
+Subject|en:Choose subject (Math, Science, English, History)|fil:Pumili ng paksa (Math, Science, English, History)|jp:Kemu  (Math, Science, English, History)|th:Lueak Wicha (Math, Science, English, History)|ch:Xuanze Kemu (Shuxue, Kexue, Yingyu, Lishi)
+Difficulty|en:Choose difficulty (Easy, Medium, Hard)|fil:Pumili ng antas (Easy, Medium, Hard)|jp:Nanido (Easy, Medium, Hard)|th:Lueak Radap Khwam Yak (Easy, Medium, Hard)|ch:Xuanze Nandu (Jiandan, Zhongdeng, Kunnan)
+Answer|en:Enter answer|fil:Ipasok ang sagot|jp:Kotae |th:Sai Khamtop|ch:Shuru Daan
+Question|en:Enter question text|fil:Ipasok ang tanong|jp:Shitsumon |th:Sai Khwam Khamtham|ch:Shuru Wenti Wenben
+Option a|en:Enter option A|fil:Ipasok ang opsyon A|jp:Opushon A  |th:Sai Tua Lueak A|ch:Shuru Xuanxiang A
+Option b|en:Enter option B|fil:Ipasok ang opsyon B|jp:Opushon B|th:Sai Tua Lueak B|ch:Shuru Xuanxiang B
+Option c|en:Enter option C|fil:Ipasok ang opsyon C|jp:Opushon C|th:Sai Tua Lueak C|ch:Shuru Xuanxiang C
+Option d|en:Enter option D|fil:Ipasok ang opsyon D|jp:Opushon D|th:Sai Tua Lueak D|ch:Shuru Xuanxiang D
+Correct Answer|en:Enter correct answer|fil:Ipasok ang tamang sagot|jp:Seikai|th:Sai Khamtop Thi Thuk Tong|ch:Shuru Zhengque Daan
+New Subject|en:Enter new subject|fil:Ipasok ang bagong paksa|jp:Atarashii Kemu|th:Sai Wicha Mai|ch:Shuru Xin Kemu
+Invalid Credentials|en:Invalid Credentials|fil:Di-wastong Kredensyal|jp:Mukou na Kuredensharu|th:Khaodai Thi Mai Thuk Tong|ch:Wuxiao Ziyuan
+Invalid Choice|en:Invalid Choice|fil:Di-wastong Pagpipilian|jp:Mukou na Sentaku|th:Khwam Lueak Thi Mai Thuk Tong|ch:Wuxiao Xuanze
+Invalid Answer|en:Invalid Answer|fil:Di-wastong Sagot|jp:Mukou na Kotae|th:Khamtop Thi Mai Thuk Tong|ch:Wuxiao Daan
+Empty Answer|en:Empty Answer|fil:Walang Sagot|jp:Kotae ga Nashi|th:Mai Mi Khamtop|ch:Meiyou Daan
+Empty Question|en:Empty Question|fil:Walang Tanong|jp:Shitsumon ga Nashi|th:Mai Mi Khamtham|ch:Meiyou Wenti
+Invalid Input|en:Invalid Input|fil:Di-wastong Input|jp:Mukou na Nyuuryoku|th:Khaodai Thi Mai Thuk Tong|ch:Wuxiao Shuru
+Correct|en:Correct|fil:Tama|jp:Tadashii|th:Thuk Tong|ch:Zhengque
+GPA equivalent|en:GPA Equivalent|fil:Katumbas na GPA|jp:GPA Souou|th:Khankhao Samam GPA|ch:Pingjun Dengdeng GPA
+Total Cumulative Score Updated|en:Total Cumulative Score|fil:Kabuuang Pinagsama-samang Puntos|jp:Goukei Ruimukei Sokoa|th:Khankhaon Samap Ruam|ch:Zongjilei Fenshu
+Excellent|en:Excellent|fil:Magaling|jp:Subarashii|th:Ying Yai|ch:Youxiu
+Great|en:Great|fil:Mahusay|jp:Sugoi|th:Dii Mak|ch:Weida
+Good|en:Good|fil:Mabuti|jp:Ii|th:Dii|ch:Hao
+Passing|en:Passing|fil:Pasado|jp:Goukaku|th:Phan|ch:Tongguo
+Review|en:Review|fil:Balikan|jp:Fukushuu|th:Tham Thotsop Ik Khrang|ch:Fuxi
+Wrong|en:Wrong|fil:Mali|jp:Machigai|th:Phid|ch:Cuo
+Press enter to continue|en:Press Enter to continue...|fil:Pindutin ang Enter upang magpatuloy...|jp:Oshite Tsuzukeru...|th:Kam Enter Phuea Thod Pai...|ch:An Huiche Jian Jixu...
+Take Quizzes|en:Take Quizzes|fil:Magsagawa ng mga Pagsusulit|jp:Kuizu|th:Tham Baep Thotsop|ch:Canyu Ceshi
+Username exists|en:Username Exist|fil:Umiiral na ang Username|jp:Yuzaa Mei wa Sonzai Suru|th:Chue Phuchai Mi Laeo|ch:Yonghuming Cunzai
+Teacher Registration Success|en:Teacher Registration Success|fil:Matagumpay na Pagrehistro ng Guro|jp:Kyoushi Touroku Seikou|th:Kaan Longthabian Khru Samret|ch:Jiaoshi Zhuce Chenggong
+Invalid Number|en:Invalid Number|fil:Di-wastong Numero|jp:Mukou na Suuji|th:Tua Lek Thi Mai Thuk Tong|ch:Wuxiao Haoma
+Question Deleted|en:Question Deleted|fil:Nabura ang Tanong|jp:Shitsumon o Sakujo Shita|th:Lop Khamtham Laeo|ch:Wenti Yibei Shanchu
+Question Number|en:Question Number|fil:Numero ng Tanong|jp:Shitsumon Bangou|th:Khamtham Lek|ch:Wenti Bianhao
+Question Unpublished|en:Question Unpublished|fil:Hindi Na-publish ang Tanong|jp:Shitsumon wa Hikoukai|th:Khamtham Mai Dai Phoei Phrae|ch:Wenti Wei Fabu
+Question Edited|en:Question Edited|fil:Na-edit ang Tanong|jp:Shitsumon o Henshuu Shita|th:Kae Khai Khamtham Laeo|ch:Wenti Yijing Xiugai
+Question Published|en:Question Published|fil:Na-publish ang Tanong|jp:Shitsumon wa Kouka Saremashita|th:Phoei Phrae Khamtham|ch:Wenti Yifabu
+Student Number|en:Student Number|fil:Numero ng Estudyante|jp:Gakusei Bangou|th:Phanak Naksuea Lek|ch:Xuesheng Bianhao
+Confirm Remove|en:Confirm Remove|fil:Kumpirmahin ang Pag-alis|jp:Sakujo o Kakunin Suru|th:Yueyan Kaan Lop|ch:Queren Shanchu
+Student Removed|en:Student Removed|fil:Natanggal ang Estudyante|jp:Gakusei o Sakujo Shita|th:Lop Naksuea Laeo|ch:Xuesheng Yibei Shanchu
+Removal Cancelled|en:Removal Cancelled|fil:Kinansela ang Pag-alis|jp:Sakujo wa Kyanseru Saremashita|th:Kaan Lop Thuk Yon|ch:Shanchu Quxiao
+for hint|en:For Hint|fil:Para sa Pahiwatig|jp:Hinto no tame|th:Samrap Kham Bai|ch:Wei Tishi
+Empty Schoolid|en:Empty Schoolid|fil:Walang Schoolid|jp:Gakko ID wa kara desu|th:Schoolid Wang|ch:Xuexiao ID Kong
+Or|en:Or|fil:O|jp:O|th:Reu|ch:Huo
+Invalid Difficulty|en:Invalid Difficulty|fil:Diwastong Kahirapan|jp:Musei na Konnan|th:Khun Nithan Mai|ch:Fouxiaozheng Nandu
+No Student|en:No Students|fil:Walang Estudyante|jp:Gakusei ga imasen|th:Mai Mi Nak Rongrian|ch:Mei You Xuesheng
+Student Number|en:Student Number|fil:Numero ng Estudyante|jp:Gakusei Bangou|th:Nomber Nak Rongrian|ch:Xuesheng Hao
+yes|en:Yes|fil:Oo|jp:Hai|th:Chai|ch:Shi
+yes/no|en:Yes/No|fil:Oo/Hindi|jp:Hai/Iie|th:Chai/Mai|ch:Shi/Bu
+Thank you|en:Thank You|fil:Salamat|jp:Arigatou|th:Khob Khun|ch:Xiexie
+Hints Left|en:Hints Left|fil:Natitirang Pahiwatig|jp:Hinto Nokori|th:Kham Bai Thi Lueang|ch:Shengyu Tishi
+Answer|en:Answer|fil:Sagot|jp:Kotae|th:Khrap|ch:Daan
+Welcome|en:Welcome|fil:Maligayang Pagdating|jp:Youkoso|th:Kinapob Khun|ch:Huan Ying
+
+
+
+
+
+
+
+
+
+
+
+
+
+

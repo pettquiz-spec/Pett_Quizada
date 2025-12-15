@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1761493246 source:c:\users\user\documents\c++_code\pett\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	<string>
+	<sstream>
+	<algorithm>
+	<cctype>
+	<limits>
+	<cstdlib>
+	<ctime>
+	<iomanip>
+	<map>
+	<locale>
+
